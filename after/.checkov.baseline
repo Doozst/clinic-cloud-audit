@@ -1,0 +1,31 @@
+{
+    "failed_checks": [
+        {
+            "file": "/main.tf",
+            "findings": [
+                {
+                    "resource": "aws_db_instance.bookings",
+                    "check_ids": [
+                        "CKV_AWS_118",
+                        "CKV_AWS_157"
+                    ]
+                },
+                {
+                    "resource": "aws_s3_bucket.patient_documents",
+                    "check_ids": [
+                        "CKV2_AWS_61",
+                        "CKV2_AWS_62",
+                        "CKV_AWS_144",
+                        "CKV_AWS_18"
+                    ]
+                },
+                {
+                    "resource": "aws_security_group.web",
+                    "check_ids": [
+                        "CKV2_AWS_5"
+                    ]
+                }
+            ]
+        }
+    ]
+}
