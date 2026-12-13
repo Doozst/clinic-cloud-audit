@@ -24,14 +24,14 @@ Files in my own project that my normal user could not edit cleanly, and a risk o
 
 ## Resolution
     cd ~/projects/clinic-cloud-audit && pwd
-    sudo chown -R karim:karim docs
+    sudo chown -R <user>:<user> docs
     mv docs/TICKET-002-*.md docs/TICKET-003-*.md docs/TICKET-004-*.md docs/tickets/
     nano docs/tickets/TICKET-00X-....md      # edited as my own user
 
-`chown karim:karim` changes both the owner and the group (`chgrp` would change only the group).
+`chown <user>:<user>` changes both the owner and the group (`chgrp` would change only the group).
 
 ## Verification
-`ls -l docs docs/tickets` showed every file as `karim karim`, the stray checksum file was moved out of the repo, and `git status --short` showed only the intended ticket files.
+`ls -l docs docs/tickets` showed every file as `<user> <user>`, the stray checksum file was moved out of the repo, and `git status --short` showed only the intended ticket files.
 
 ## Lessons learned
 1. Read the error literally: "No such file or directory" means check the path (`pwd`, `ls`). "Permission denied" means check ownership or permissions.

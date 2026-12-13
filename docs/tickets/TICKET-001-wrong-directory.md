@@ -11,7 +11,7 @@
 ```bash
 ls -a
 find ~ -maxdepth 4 -name kms.tf 2>/dev/null
-# result: /home/karim/after/kms.tf
+# result: ~/after/kms.tf
 ```
 The file I created last was in my home folder, not in the project.
 
